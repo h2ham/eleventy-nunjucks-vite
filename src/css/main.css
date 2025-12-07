@@ -1,0 +1,129 @@
+/* modern-normalizeをインポート */
+@import 'modern-normalize/modern-normalize.css';
+
+/* BEM構成のベーススタイル */
+:root {
+  --color-primary: #333;
+  --color-secondary: #666;
+  --color-background: #fff;
+  --color-text: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+/* レイアウト */
+.main {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 1rem;
+}
+
+.main__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.main__title {
+  margin: 0 0 1rem 0;
+  font-size: 2rem;
+  color: var(--color-primary);
+}
+
+.main__description {
+  margin: 0;
+  color: var(--color-secondary);
+}
+
+/* ヘッダー */
+.header {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  padding: 1rem 0;
+}
+
+.header__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.header__logo-link {
+  color: var(--color-background);
+  text-decoration: none;
+}
+
+.header__logo-link:hover {
+  opacity: 0.8;
+}
+
+.header__nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem;
+}
+
+.header__nav-item {
+  margin: 0;
+}
+
+.header__nav-link {
+  color: var(--color-background);
+  text-decoration: none;
+}
+
+.header__nav-link:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* フッター */
+.footer {
+  background-color: var(--color-secondary);
+  color: var(--color-background);
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.footer__copyright {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+/* BEM構成の例 */
+.block {
+  display: block;
+}
+
+.block__element {
+  margin: 0;
+}
+
+.block__element--modifier {
+  font-weight: bold;
+}
+
